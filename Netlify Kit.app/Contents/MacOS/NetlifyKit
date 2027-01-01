@@ -1,0 +1,3 @@
+#!/bin/zsh -f
+set -e
+exec /usr/bin/open -a Terminal "${0:A:h:h}/Resources/run-menu.command"

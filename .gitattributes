@@ -1,0 +1,11 @@
+* text=auto
+
+# macOS 실행 파일은 반드시 LF 줄바꿈
+*.command text eol=lf
+*.sh      text eol=lf
+*.py      text eol=lf
+*.plist   text eol=lf
+NetlifyKit text eol=lf
+
+*.pdf binary
+*.png binary
