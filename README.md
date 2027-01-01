@@ -100,12 +100,12 @@
 
 이 저장소는 **비공개(Private)** 입니다. 초대받은 GitHub 계정으로 로그인해야 보이고 받을 수 있습니다. 로그인하지 않았거나 권한이 없으면 `404`(없는 페이지)로 나옵니다.
 
-1. [저장소 페이지](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS)를 엽니다.
-2. 초록색 **Code** 버튼 → **Download ZIP**을 누릅니다.
-3. `다운로드` 폴더의 ZIP 파일을 두 번 눌러 풉니다.
-4. 정상 결과: `Netlify-CLI_One-Click_Kit_MacOS-main` 폴더 안에 `시작하기.command`가 보입니다.
+1. [최신 릴리즈 페이지](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases/latest)를 엽니다.
+2. 아래쪽 **Assets**에서 **Source code (zip)** 을 누릅니다.
+3. `다운로드` 폴더의 ZIP 파일을 두 번 눌러 풉니다. 예전 판 위에 덮어쓰지 마세요.
+4. 정상 결과: `Netlify-CLI_One-Click_Kit_MacOS-1.0.0` 폴더 안에 `시작하기.command`가 보입니다.
 
-개발자는 `git clone https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS.git` 으로 받아도 됩니다. 따로 만든 Release(배포판)는 없습니다.
+개발자는 `git clone https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS.git` 으로 받아도 됩니다.
 
 ## 5. 빠른 시작
 
@@ -444,7 +444,7 @@ NF="$HOME/Library/Application Support/SoDam Netlify/cli/bin/netlify"
 
 - **빌드**: 없습니다. 파일 그대로 실행합니다.
 - **자동 테스트·린트**: 저장소에 포함된 것이 없습니다.
-- **키트 배포**: 이 GitHub 저장소의 ZIP 내려받기입니다. Release는 만들지 않았습니다.
+- **키트 배포**: [GitHub Releases](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases)의 Source code (zip)입니다. 별도 설치 파일은 없습니다.
 - **2027-01-01에 한 확인**(저장소 밖의 임시 시험 코드 사용):
 
 | 확인 | 결과 |
@@ -460,7 +460,7 @@ NF="$HOME/Library/Application Support/SoDam Netlify/cli/bin/netlify"
 
 ### 업데이트
 
-- **키트**: 저장소에서 ZIP을 새로 받아 새 폴더에 풉니다. 설치한 CLI와 `sites.json`은 키트 폴더 밖에 있어 남습니다.
+- **키트**: [최신 릴리즈](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases/latest)에서 ZIP을 새로 받아 새 폴더에 풉니다. 설치한 CLI와 `sites.json`은 키트 폴더 밖에 있어 남습니다.
 - **Netlify CLI**: `설치 · 업데이트` 버튼은 키트가 정한 **27.33.0**을 설치합니다. 최신 버전으로 자동으로 올리지는 않습니다.
 
 ### 제거
@@ -474,7 +474,7 @@ NF="$HOME/Library/Application Support/SoDam Netlify/cli/bin/netlify"
 ## 16. 업데이트 내역
 
 <details>
-<summary><b>1.0 · 2027-01-01 · macOS판 첫 GitHub 반영</b></summary>
+<summary><b>v1.0.0 · 2027-01-01 · macOS판 첫 릴리즈</b></summary>
 
 - Windows판을 바탕으로 만든 macOS판: zsh 실행 파일, `Netlify Kit.app`, Python 서버
 - macOS 폴더 선택 창, 직접 누르는 설치, 로컬 샘플 미리보기, 진짜 공개 전 `YES` 확인
