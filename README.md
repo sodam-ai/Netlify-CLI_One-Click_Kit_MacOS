@@ -241,7 +241,7 @@ chmod +x *.command "Netlify Kit.app/Contents/MacOS/NetlifyKit" "Netlify Kit.app/
 복사해서 올릴 때는 `netlify.toml`, `package.json`, `package-lock.json`, `.gitignore`, `.DS_Store`와 `.git`, `.netlify`, `node_modules`, `.cache`, `.idea`, `.vscode`, `.github` 폴더를 뺍니다.
 
 > [!CAUTION]
-> 두 번째 방식에서 키트는 `netlify.toml`의 `[build]` 안 `base`와 `publish`만 확인합니다. 상황별 설정(`[context.*]`) 등으로 **다른 폴더가 올라가면 검사하지 못합니다.** 걱정되면 빌드 결과 폴더(예: `dist`)를 직접 고르세요. 그 폴더에 위 설정 파일이 없으면 첫 번째 방식으로 올라갑니다.
+> 두 번째 방식에서 키트는 `netlify.toml`의 `[build]` 안 `base`와 `publish`만 확인합니다. 상황별 설정(`[context.*]`) 등으로 **다른 폴더가 올라가면 검사하지 못합니다.** 또 파일 검사는 **빌드하기 전에** 하므로, 빌드하면서 새로 생기는 파일은 비밀 파일 검사를 받지 않습니다. 걱정되면 빌드 결과 폴더(예: `dist`)를 직접 고르세요. 그 폴더에 위 설정 파일이 없으면 첫 번째 방식으로 올라갑니다.
 
 ### 9.3 내 사이트 관리
 
@@ -409,7 +409,7 @@ sequenceDiagram
 ### 알려진 한계
 
 1. 사이트가 0개인 계정에서는 `내 사이트 올리기`·`내 사이트 관리`가 실패합니다(먼저 연습으로 올리기).
-2. 설정 파일이 있는 프로젝트의 검사는 `[build]`의 `base`·`publish`까지입니다([9.2](#92-내-웹사이트-올리기)의 주의 참고).
+2. 설정 파일이 있는 프로젝트의 검사는 `[build]`의 `base`·`publish`까지이며, 빌드 중에 생긴 파일은 검사하지 않습니다([9.2](#92-내-웹사이트-올리기)의 주의 참고).
 3. 비밀 검사는 파일 이름만 봅니다.
 4. 실제 Mac과 실제 Netlify 계정에서 시험하지 않았습니다.
 
