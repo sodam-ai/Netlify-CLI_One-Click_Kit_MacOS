@@ -100,12 +100,12 @@ Words worth knowing:
 
 This repository is **private**. You must be signed in to an invited GitHub account to see and download it. Without sign-in or permission you get a `404` (page not found).
 
-1. Open the [repository page](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS).
-2. Click the green **Code** button, then **Download ZIP**.
-3. Double-click the ZIP in your `Downloads` folder to unpack it.
-4. Expected result: you see `시작하기.command` inside the `Netlify-CLI_One-Click_Kit_MacOS-main` folder.
+1. Open the [latest release page](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases/latest).
+2. Under **Assets** at the bottom, click **Source code (zip)**.
+3. Double-click the ZIP in your `Downloads` folder to unpack it. Do not unpack over an older version.
+4. Expected result: you see `시작하기.command` inside the `Netlify-CLI_One-Click_Kit_MacOS-1.0.0` folder.
 
-Developers can also use `git clone https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS.git`. There is no separate Release.
+Developers can also use `git clone https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS.git`.
 
 ## 5. Quick start
 
@@ -444,7 +444,7 @@ Direct commands skip the kit's file check, and the setting that turns off usage 
 
 - **Build**: none. The files run as they are.
 - **Automated tests and lint**: none are included in the repository.
-- **Distribution**: ZIP download from this GitHub repository. No Release has been created.
+- **Distribution**: Source code (zip) from [GitHub Releases](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases). There is no separate installer.
 - **Checks done on 2027-01-01** (with temporary test code kept outside the repository):
 
 | Check | Result |
@@ -460,7 +460,7 @@ To check it yourself: Diagnosis → Sample preview → Practice upload → Previ
 
 ### Updating
 
-- **The kit**: download a new ZIP and unpack it into a new folder. The installed CLI and `sites.json` are outside the kit folder and stay.
+- **The kit**: download the ZIP from the [latest release](https://github.com/sodam-ai/Netlify-CLI_One-Click_Kit_MacOS/releases/latest) and unpack it into a new folder. The installed CLI and `sites.json` are outside the kit folder and stay.
 - **Netlify CLI**: the `설치 · 업데이트` (Install · Update) button installs **27.33.0**, the version the kit pins. It does not move to the newest version by itself.
 
 ### Removing
@@ -474,7 +474,7 @@ To check it yourself: Diagnosis → Sample preview → Practice upload → Previ
 ## 16. Update history
 
 <details>
-<summary><b>1.0 · 2027-01-01 · First GitHub publication of the macOS edition</b></summary>
+<summary><b>v1.0.0 · 2027-01-01 · First release of the macOS edition</b></summary>
 
 - macOS edition based on the Windows one: zsh start files, `Netlify Kit.app`, Python server
 - macOS folder window, install only when you click, local sample preview, `YES` check before publishing
