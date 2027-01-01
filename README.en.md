@@ -241,7 +241,7 @@ The check looks at **file names only**. It cannot find passwords or keys written
 When copying, it leaves out `netlify.toml`, `package.json`, `package-lock.json`, `.gitignore`, `.DS_Store` and the `.git`, `.netlify`, `node_modules`, `.cache`, `.idea`, `.vscode`, `.github` folders.
 
 > [!CAUTION]
-> In the second case the kit only checks `base` and `publish` inside `[build]` in `netlify.toml`. If **a different folder is uploaded** because of context settings (`[context.*]`) or similar, it is not checked. If in doubt, choose the build output folder (for example `dist`) directly. If that folder has none of the three files above, it is uploaded the first way.
+> In the second case the kit only checks `base` and `publish` inside `[build]` in `netlify.toml`. If **a different folder is uploaded** because of context settings (`[context.*]`) or similar, it is not checked. Also, files are checked **before the build**, so files created during the build get no secret-file check. If in doubt, choose the build output folder (for example `dist`) directly. If that folder has none of the three files above, it is uploaded the first way.
 
 ### 9.3 Managing my sites
 
@@ -409,7 +409,7 @@ The kit has no server of its own and collects no statistics.
 ### Known limits
 
 1. With an account that has no site, `내 사이트 올리기` and `내 사이트 관리` fail (do a practice upload first).
-2. For projects with settings files, the check covers only `base` and `publish` in `[build]` (see the caution in [9.2](#92-uploading-my-website)).
+2. For projects with settings files, the check covers only `base` and `publish` in `[build]`, and files created during the build are not checked (see the caution in [9.2](#92-uploading-my-website)).
 3. The secret check looks at file names only.
 4. Not tested on a real Mac or with a real Netlify account.
 
